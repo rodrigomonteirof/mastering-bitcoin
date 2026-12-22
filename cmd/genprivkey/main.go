@@ -20,4 +20,8 @@ func main() {
 	fmt.Printf("Hex - Private Key: %v\n", p.Hex())
 
 	fmt.Printf("Decimal - Private Key: %v\n", p.Decimal())
+
+	c := wif.EncodeCompressed(p)
+
+	fmt.Printf("WIF - Private Key: %v\n", c)
 }
